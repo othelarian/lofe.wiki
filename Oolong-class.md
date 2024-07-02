@@ -14,8 +14,6 @@ Note: this API use LiveScript's notation in kebab-case, but compile in JavaScrip
 
 ### Constructor
 
-(WIP)
-
 ```
 (
 @id      = void,
